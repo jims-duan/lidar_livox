@@ -1,3 +1,5 @@
 build/
 devel/
 log/
+
+open3d141/lib/libOpen3D_3rdparty_assimp_assimp.a
