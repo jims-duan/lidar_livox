@@ -2,4 +2,4 @@ build/
 devel/
 log/
 
-open3d141/lib/*.a
+open3d141/
